@@ -1,4 +1,4 @@
-## 🚀 About XUI
+## ⚡ About XUI
 
 **XUI** is an enterprise-grade IPTV management platform developed for IPTV providers who demand performance, scalability, and reliability.
 
