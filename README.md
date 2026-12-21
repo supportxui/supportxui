@@ -83,8 +83,6 @@ Advanced troubleshooting with freeze diagnosis, source health monitoring, analys
 </tr>
 </table>
 
----
-
 ## 🏗️ Infrastructure & Networking
 
 XUI provides advanced infrastructure management tools to help IPTV operators build scalable and highly available streaming environments.
