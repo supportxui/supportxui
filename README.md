@@ -16,7 +16,6 @@ Whether managing a regional IPTV operation or a global streaming infrastructure,
 <td width="50%" valign="top">
 
 ### 🖥️ Multi Main Servers
-Deploy multiple Main Servers for high availability, redundancy, improved scalability, and simplified maintenance.
 
 </td>
 </tr>
