@@ -13,107 +13,47 @@ XUI Paid Version introduces powerful infrastructure and management capabilities 
 <table>
 <tr>
 <td width="50%" valign="top">
-
 ### 🛡️ H-System
-Advanced DDoS protection for panel and stream delivery, helping maintain service availability during network attacks.
-
 </td>
 <td width="50%" valign="top">
-
 ### 🖥️ Multi Main Servers
-Deploy multiple Main Servers for high availability, redundancy, improved scalability, and simplified maintenance.
-
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
 ### 🌐 UCS — Unblocking Central System
-Intelligent traffic routing, ISP blocking mitigation, origin server protection, Geo Load Balancing, and SSL support.
-
 </td>
 <td width="50%" valign="top">
-
 ### ⚡ CDN Integration
-Integration with DTag CDN (America, Europe, Asia), WC CDN, and Mask CDN to improve streaming performance and reduce latency.
-
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
 ### 🌍 Server Blocking Status & Geo Routing Check
-Monitor server accessibility across different geographic regions and identify routing or blocking issues.
-
 </td>
 <td width="50%" valign="top">
-
 ### 📡 EPG Center
-Centralized Electronic Program Guide management with automatic updates and simplified channel mapping.
-
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
 ### 🔄 Loopback Channel Management
-Create and manage loopback channels for testing, diagnostics, monitoring, and maintenance.
-
 </td>
 <td width="50%" valign="top">
-
 ### 🗺️ Geo Control
-Apply geographic routing policies for popular channels to optimize performance and regional user experiences.
-
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
 ### 📂 Server / Category Allocation
-Flexible content category assignment across streaming servers with a redesigned management interface.
-
 </td>
 <td width="50%" valign="top">
-
 ### 🔍 XDS — XUI Debug System
-Advanced troubleshooting with freeze diagnosis, source health monitoring, analysis tools, and leak detection.
-
 </td>
 </tr>
 </table>
 
-## 🔐 Security & Reliability
-
-Infrastructure protection and service availability are essential for professional streaming operations.
-
-XUI combines multiple technologies to help operators maintain a stable and secure environment.
-
-- **DDoS Protection** — Advanced panel and stream delivery protection.
-- **Origin Protection** — Protect origin server infrastructure.
-- **ISP Blocking Mitigation** — Intelligent routing through UCS.
-- **SSL Support** — Secure communication.
-- **Server Diagnostics** — Identify regional accessibility and routing issues.
-- **High Availability** — Multiple Main Server architecture.
-
-## 💎 Why Choose XUI 1.8?
-
-<div align="center">
-
-| Feature | Advantage |
-|:---|:---|
-| 🏢 Enterprise Infrastructure | Professional IPTV management |
-| ⚡ Network Optimization | Improved network stability and routing |
-| 🛡️ Advanced Protection | DDoS protection |
-| 🌍 Global CDN | Worldwide CDN integration |
-| 🔄 High Availability | Redundant server architecture |
-| 📡 Intelligent Routing | Geo Load Balancing |
-| 🔍 Advanced Diagnostics | Monitoring and troubleshooting |
-| 📈 Scalability | Small and large IPTV deployments |
-
-</div>
-
-## 🌐 Official XUI Resources
+## 🌐 Official XUI
 
 <div align="center">
 
