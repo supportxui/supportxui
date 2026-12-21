@@ -1,6 +1,6 @@
 ## 🚀 About XUI
 
-**XUI 1.8** is an enterprise-grade IPTV management platform developed for IPTV providers who demand performance, scalability, and reliability.
+**XUI** is an enterprise-grade IPTV management platform developed for IPTV providers who demand performance, scalability, and reliability.
 
 Combining advanced networking, intelligent traffic routing, infrastructure management, monitoring, and security, XUI provides the essential tools to operate and scale modern IPTV services.
 
@@ -8,7 +8,7 @@ Whether managing a regional IPTV operation or a global streaming infrastructure,
 
 ## ⭐ Premium Features
 
-XUI 1.8 Paid Version introduces powerful infrastructure and management capabilities designed for professional IPTV operators.
+XUI Paid Version introduces powerful infrastructure and management capabilities designed for professional IPTV operators.
 
 <table>
 <tr>
@@ -83,23 +83,6 @@ Advanced troubleshooting with freeze diagnosis, source health monitoring, analys
 </tr>
 </table>
 
-## 🏗️ Infrastructure & Networking
-
-XUI provides advanced infrastructure management tools to help IPTV operators build scalable and highly available streaming environments.
-
-| Capability | Description |
-|---|---|
-| Multi Main Architecture | High availability and redundancy |
-| Intelligent Routing | Optimized network traffic distribution |
-| Geo Load Balancing | Geographic traffic distribution |
-| CDN Integration | Global content delivery integration |
-| Origin Protection | Protection for origin infrastructure |
-| SSL Support | Secure communication |
-| Geo Routing | Region-based routing policies |
-| Server Monitoring | Geographic accessibility diagnostics |
-
----
-
 ## 🔐 Security & Reliability
 
 Infrastructure protection and service availability are essential for professional streaming operations.
@@ -112,23 +95,6 @@ XUI combines multiple technologies to help operators maintain a stable and secur
 - **SSL Support** — Secure communication.
 - **Server Diagnostics** — Identify regional accessibility and routing issues.
 - **High Availability** — Multiple Main Server architecture.
-
----
-
-## 📊 Monitoring & Management
-
-XUI provides centralized management and diagnostic capabilities for daily IPTV operations.
-
-| System | Purpose |
-|---|---|
-| XDS | Advanced debugging and troubleshooting |
-| EPG Center | Centralized EPG management |
-| Geo Routing Check | Geographic accessibility monitoring |
-| Loopback Channels | Testing and diagnostics |
-| Server Allocation | Content and server organization |
-| Geo Control | Regional traffic policies |
-
----
 
 ## 💎 Why Choose XUI 1.8?
 
@@ -146,8 +112,6 @@ XUI provides centralized management and diagnostic capabilities for daily IPTV o
 | 📈 Scalability | Small and large IPTV deployments |
 
 </div>
-
----
 
 ## 🌐 Official XUI Resources
 
@@ -171,20 +135,11 @@ XUI provides centralized management and diagnostic capabilities for daily IPTV o
 
 For technical assistance, service inquiries, or general questions, contact our official support team.
 
-**Telegram:** [@xui_support](https://t.me/xui_support)
-
 **Website:** [https://xuiofficial.com/](https://xuiofficial.com/)
 
----
+**Telegram:** [@xui_support](https://t.me/xui_support)
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C896,50:087F5B,100:061B16&height=120&section=footer" width="100%" />
-
-### XUI 1.8 — Built for Performance. Designed for Scale.
-
 **Powering Professional IPTV Infrastructure.**
-
 © XUI. All Rights Reserved.
-
 </div>
