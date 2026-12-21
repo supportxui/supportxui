@@ -6,8 +6,6 @@ Combining advanced networking, intelligent traffic routing, infrastructure manag
 
 Whether managing a regional IPTV operation or a global streaming infrastructure, XUI helps operators improve service availability, optimize network performance, and simplify day-to-day administration.
 
----
-
 ## ⭐ Premium Features
 
 XUI 1.8 Paid Version introduces powerful infrastructure and management capabilities designed for professional IPTV operators.
