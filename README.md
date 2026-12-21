@@ -7,8 +7,6 @@
 
 </div>
 
----
-
 ## 🚀 About XUI
 
 **XUI 1.8** is an enterprise-grade IPTV management platform developed for IPTV providers who demand performance, scalability, and reliability.
