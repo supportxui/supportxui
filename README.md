@@ -39,10 +39,4 @@ please contact our official support team.
 
 **Telegram:** [@xui_support](https://t.me/xui_support)
 
-<br/>
-
----
-
-<sub>© XUI. All Rights Reserved.</sub>
-
 </div>
