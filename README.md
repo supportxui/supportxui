@@ -10,68 +10,25 @@ Whether managing a regional IPTV operation or a global streaming infrastructure,
 
 XUI Paid Version introduces powerful infrastructure and management capabilities designed for professional IPTV operators.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-  
-### 🛡️ H-System
+**🛡️ H-System**
 
-</td>
-<td width="50%" valign="top">
-  
-### 🖥️ Multi Main Servers
+**🖥️ Multi Main Servers**
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  
-### 🌐 UCS — Unblocking Central System
+**🌐 UCS — Unblocking Central System**
 
-</td>
-<td width="50%" valign="top">
-  
-### ⚡ CDN Integration
+**⚡ CDN Integration**
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  
-### 🌍 Server Blocking Status & Geo Routing Check
+**🌍 Server Blocking Status & Geo Routing Check**
 
-</td>
-<td width="50%" valign="top">
-  
-### 📡 EPG Center
-  
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  
-### 🔄 Loopback Channel Management
+**📡 EPG Center**
 
-</td>
-<td width="50%" valign="top">
-  
-### 🗺️ Geo Control
+**🔄 Loopback Channel Management**
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  
-### 📂 Server / Category Allocation
-  
-</td>
-<td width="50%" valign="top">
-  
-### 🔍 XDS — XUI Debug System
+**🗺️ Geo Control**
 
-</td>
-</tr>
-</table>
+**📂 Server / Category Allocation**
+
+**🔍 XDS — XUI Debug System**
 
 ## 🌐 Official XUI
 
