@@ -7,7 +7,7 @@ Combining advanced networking, intelligent traffic routing, infrastructure manag
 Whether managing a regional IPTV operation or a global streaming infrastructure, XUI helps operators improve service availability, optimize network performance, and simplify day-to-day administration.
 
 
-## Official XUI
+## 🌐 Official XUI
 
 <div align="center">
   
