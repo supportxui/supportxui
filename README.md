@@ -6,68 +6,50 @@ Combining advanced networking, intelligent traffic routing, infrastructure manag
 
 Whether managing a regional IPTV operation or a global streaming infrastructure, XUI helps operators improve service availability, optimize network performance, and simplify day-to-day administration.
 
-<table>
-<tr>
-<td width="50%">
 
-### 🛡️ H-System
-
-</td>
-<td width="50%" valign="top">
-
-### 🖥️ Multi Main Servers
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🌐 UCS — Unblocking Central System
-
-</td>
-<td width="50%" valign="top">
-
-### ⚡ CDN Integration
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🌍 Server Blocking Status & Geo Routing Check
-
-</td>
-<td width="50%" valign="top">
-
-### 📡 EPG Center
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔄 Loopback Channel Management
-
-</td>
-<td width="50%" valign="top">
-
-### 🗺️ Geo Control
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📂 Server / Category Allocation
-
-</td>
-<td width="50%" valign="top">
-
-### 🔍 XDS — XUI Debug System
-
-</td>
-</tr>
+<table width="100%" style="width:100%; table-layout:fixed;">
+  <tr>
+    <td width="50%">
+      <strong>🛡️ H-System</strong>
+    </td>
+    <td width="50%">
+      <strong>🖥️ Multi Main Servers</strong>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <strong>🌐 UCS — Unblocking Central System</strong>
+    </td>
+    <td width="50%">
+      <strong>⚡ CDN Integration</strong>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <strong>🌍 Server Blocking & Geo Routing Check</strong>
+    </td>
+    <td width="50%">
+      <strong>📡 EPG Center</strong>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <strong>🔄 Loopback Channel Management</strong>
+    </td>
+    <td width="50%">
+      <strong>🗺️ Geo Control</strong>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <strong>📂 Server / Category Allocation</strong>
+    </td>
+    <td width="50%">
+      <strong>🔍 XDS — XUI Debug System</strong>
+    </td>
+  </tr>
 </table>
+
 
 ## Official XUI
 
