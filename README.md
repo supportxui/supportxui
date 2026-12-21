@@ -1,6 +1,6 @@
-<p align="center">
+<!-- <p align="center">
   <img src="1.png" width="100%" alt="XUI - Modern IIPP Management Platform">
-</p>
+</p> -->
 
 ## ⚡ About XUI
 
