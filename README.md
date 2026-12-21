@@ -6,25 +6,15 @@ Combining advanced networking, intelligent traffic routing, infrastructure manag
 
 Whether managing a regional IPTV operation or a global streaming infrastructure, XUI helps operators improve service availability, optimize network performance, and simplify day-to-day administration.
 
-**🛡️ H-System**
+**🛡️ H-System** &nbsp;&nbsp;&nbsp;&nbsp; **🖥️ Multi Main Servers**
 
-**🖥️ Multi Main Servers**
+**🌐 UCS — Unblocking Central System** &nbsp;&nbsp;&nbsp;&nbsp; **⚡ CDN Integration**
 
-**🌐 UCS — Unblocking Central System**
+**🌍 Server Blocking Status & Geo Routing Check** &nbsp;&nbsp;&nbsp;&nbsp; **📡 EPG Center**
 
-**⚡ CDN Integration**
+**🔄 Loopback Channel Management** &nbsp;&nbsp;&nbsp;&nbsp; **🗺️ Geo Control**
 
-**🌍 Server Blocking Status & Geo Routing Check**
-
-**📡 EPG Center**
-
-**🔄 Loopback Channel Management**
-
-**🗺️ Geo Control**
-
-**📂 Server / Category Allocation**
-
-**🔍 XDS — XUI Debug System**
+**📂 Server / Category Allocation** &nbsp;&nbsp;&nbsp;&nbsp; **🔍 XDS — XUI Debug System**
 
 ## Official XUI
 
