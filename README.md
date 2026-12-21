@@ -8,9 +8,9 @@ Whether managing a regional IPTV operation or a global streaming infrastructure,
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%">
 
-# 🛡️ H-System
+### 🛡️ H-System
 
 </td>
 <td width="50%" valign="top">
