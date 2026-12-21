@@ -10,8 +10,7 @@ Whether managing a regional IPTV operation or a global streaming infrastructure,
 <tr>
 <td width="50%" valign="top">
 
-### 🛡️ H-System
-Advanced DDoS protection for panel and stream delivery, helping maintain service availability during network attacks.
+# 🛡️ H-System
 
 </td>
 <td width="50%" valign="top">
