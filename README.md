@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:061B16,40:087F5B,100:00C896&height=230&section=header&text=XUI&fontSize=100&fontColor=FFFFFF&fontAlignY=38&desc=ADVANCED%20IPTV%20%26%20OTT%20INFRASTRUCTURE&descSize=17&descAlignY=60" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:063B70,50:087DBB,100:00A8E8&height=220&section=header&text=XUI%201.8&fontSize=85&fontColor=FFFFFF&fontAlignY=40&desc=ADVANCED%20IIPP%20%26%20OTT%20INFRASTRUCTURE&descSize=16&descAlignY=62" width="100%" />
 
 # XUI 1.8
 
