@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/xui-banner.png" width="100%" alt="XUI - Modern IIPP Management Platform">
+  <img src="1.png" width="100%" alt="XUI - Modern IIPP Management Platform">
 </p>
 
 ## ⚡ About XUI
