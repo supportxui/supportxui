@@ -5,26 +5,6 @@
 
 # XUI 1.8
 
-### Enterprise IPTV Management & Infrastructure Platform
-
-**Powering the Next Generation of IPTV Services**
-
-<p>
-  <a href="https://xuiofficial.com/">
-    <img src="https://img.shields.io/badge/Official_Website-XUI-00C896?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  <a href="https://xuiofficial.com/docs/getting-started/introduction">
-    <img src="https://img.shields.io/badge/Documentation-Explore-1687D9?style=for-the-badge&logo=readthedocs&logoColor=white" />
-  </a>
-  <a href="https://t.me/xui_support">
-    <img src="https://img.shields.io/badge/Telegram-Support-229ED9?style=for-the-badge&logo=telegram&logoColor=white" />
-  </a>
-</p>
-
-<img src="https://img.shields.io/badge/Version-1.8-00C896?style=flat-square" />
-<img src="https://img.shields.io/badge/Edition-Paid%20Version-00C896?style=flat-square" />
-<img src="https://img.shields.io/badge/Platform-IPTV%20%26%20OTT-00C896?style=flat-square" />
-
 </div>
 
 ---
