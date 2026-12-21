@@ -6,48 +6,35 @@ Combining advanced networking, intelligent traffic routing, infrastructure manag
 
 Whether managing a regional IPTV operation or a global streaming infrastructure, XUI helps operators improve service availability, optimize network performance, and simplify day-to-day administration.
 
-
 <table>
-  <tr>
-    <td width="50%">
-      <strong>🛡️ H-System</strong>
-    </td>
-    <td width="50%">
-      <strong>🖥️ Multi Main Servers</strong>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <strong>🌐 UCS — Unblocking Central System</strong>
-    </td>
-    <td width="50%">
-      <strong>⚡ CDN Integration</strong>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <strong>🌍 Server Blocking Status & Geo Routing Check</strong>
-    </td>
-    <td width="50%">
-      <strong>📡 EPG Center</strong>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <strong>🔄 Loopback Channel Management</strong>
-    </td>
-    <td width="50%">
-      <strong>🗺️ Geo Control</strong>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <strong>📂 Server / Category Allocation</strong>
-    </td>
-    <td width="50%">
-      <strong>🔍 XDS — XUI Debug System</strong>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📺 Entertainment
+Enjoy a convenient digital entertainment experience through XUI.
+
+</td>
+<td width="50%" valign="top">
+
+### 📱 Device Compatibility
+Designed with compatible devices and applications in mind.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⚡ Continuous Improvement
+We continuously work to improve our services and customer experience.
+
+</td>
+<td width="50%" valign="top">
+
+### 🛠️ Customer Support
+Our support team is available to assist customers with service-related questions.
+
+</td>
+</tr>
 </table>
 
 ## Official XUI
