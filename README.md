@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/xui-banner.png" width="100%" alt="XUI - Modern IIPP Management Platform">
+</p>
+
 ## ⚡ About XUI
 
 **XUI** is an enterprise-grade IPTV management platform developed for IPTV providers who demand performance, scalability, and reliability.
