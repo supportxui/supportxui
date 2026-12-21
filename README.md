@@ -13,7 +13,9 @@ XUI Paid Version introduces powerful infrastructure and management capabilities 
 <table>
 <tr>
 <td width="50%" valign="top">
+  
 ### 🛡️ H-System
+
 </td>
 <td width="50%" valign="top">
 ### 🖥️ Multi Main Servers
