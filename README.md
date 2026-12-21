@@ -1,69 +1,116 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A12,50:087F5B,100:00C896&height=220&section=header&text=XUI&fontSize=85&fontColor=FFFFFF&fontAlignY=38&desc=YOUR%20ENTERTAINMENT.%20YOUR%20EXPERIENCE.&descAlignY=60&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:061B16,40:087F5B,100:00C896&height=230&section=header&text=XUI&fontSize=100&fontColor=FFFFFF&fontAlignY=38&desc=ADVANCED%20IPTV%20%26%20OTT%20INFRASTRUCTURE&descSize=17&descAlignY=60" width="100%" />
 
-# XUI OFFICIAL
+# XUI 1.8
 
-### Premium Digital Entertainment Experience
+### Enterprise IPTV Management & Infrastructure Platform
+
+**Powering the Next Generation of IPTV Services**
 
 <p>
   <a href="https://xuiofficial.com/">
-    <img src="https://img.shields.io/badge/WEBSITE-xuiofficial.com-00C896?style=for-the-badge&logo=googlechrome&logoColor=white" />
+    <img src="https://img.shields.io/badge/Official_Website-XUI-00C896?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://xuiofficial.com/docs/getting-started/introduction">
+    <img src="https://img.shields.io/badge/Documentation-Explore-1687D9?style=for-the-badge&logo=readthedocs&logoColor=white" />
   </a>
   <a href="https://t.me/xui_support">
-    <img src="https://img.shields.io/badge/TELEGRAM-Official%20Support-229ED9?style=for-the-badge&logo=telegram&logoColor=white" />
+    <img src="https://img.shields.io/badge/Telegram-Support-229ED9?style=for-the-badge&logo=telegram&logoColor=white" />
   </a>
 </p>
 
-<p>
-  <img src="https://img.shields.io/badge/Entertainment-Redefined-00C896?style=flat-square" />
-  <img src="https://img.shields.io/badge/Customer%20Support-Available-00C896?style=flat-square" />
-  <img src="https://img.shields.io/badge/Platform-XUI-00C896?style=flat-square" />
-</p>
+<img src="https://img.shields.io/badge/Version-1.8-00C896?style=flat-square" />
+<img src="https://img.shields.io/badge/Edition-Paid%20Version-00C896?style=flat-square" />
+<img src="https://img.shields.io/badge/Platform-IPTV%20%26%20OTT-00C896?style=flat-square" />
 
 </div>
 
 ---
 
-## 🌟 Welcome to XUI
+## 🚀 About XUI
 
-**XUI** is an entertainment-focused service designed to bring a convenient and enjoyable viewing experience to our customers.
+**XUI 1.8** is an enterprise-grade IPTV management platform developed for IPTV providers who demand performance, scalability, and reliability.
 
-Our goal is to provide an accessible, user-friendly platform with a focus on service quality, compatibility, and continuous development.
+Combining advanced networking, intelligent traffic routing, infrastructure management, monitoring, and security, XUI provides the essential tools to operate and scale modern IPTV services.
 
-We believe entertainment should be simple, convenient, and accessible.
+Whether managing a regional IPTV operation or a global streaming infrastructure, XUI helps operators improve service availability, optimize network performance, and simplify day-to-day administration.
 
 ---
 
-## ✨ Our Features
+## ⭐ Premium Features
+
+XUI 1.8 Paid Version introduces powerful infrastructure and management capabilities designed for professional IPTV operators.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 📺 Entertainment
-Enjoy a convenient digital entertainment experience through XUI.
+### 🛡️ H-System
+Advanced DDoS protection for panel and stream delivery, helping maintain service availability during network attacks.
 
 </td>
 <td width="50%" valign="top">
 
-### 📱 Device Compatibility
-Designed with compatible devices and applications in mind.
+### 🖥️ Multi Main Servers
+Deploy multiple Main Servers for high availability, redundancy, improved scalability, and simplified maintenance.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### ⚡ Continuous Improvement
-We continuously work to improve our services and customer experience.
+### 🌐 UCS — Unblocking Central System
+Intelligent traffic routing, ISP blocking mitigation, origin server protection, Geo Load Balancing, and SSL support.
 
 </td>
 <td width="50%" valign="top">
 
-### 🛠️ Customer Support
-Our support team is available to assist customers with service-related questions.
+### ⚡ CDN Integration
+Integration with DTag CDN (America, Europe, Asia), WC CDN, and Mask CDN to improve streaming performance and reduce latency.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌍 Server Blocking Status & Geo Routing Check
+Monitor server accessibility across different geographic regions and identify routing or blocking issues.
+
+</td>
+<td width="50%" valign="top">
+
+### 📡 EPG Center
+Centralized Electronic Program Guide management with automatic updates and simplified channel mapping.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔄 Loopback Channel Management
+Create and manage loopback channels for testing, diagnostics, monitoring, and maintenance.
+
+</td>
+<td width="50%" valign="top">
+
+### 🗺️ Geo Control
+Apply geographic routing policies for popular channels to optimize performance and regional user experiences.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📂 Server / Category Allocation
+Flexible content category assignment across streaming servers with a redesigned management interface.
+
+</td>
+<td width="50%" valign="top">
+
+### 🔍 XDS — XUI Debug System
+Advanced troubleshooting with freeze diagnosis, source health monitoring, analysis tools, and leak detection.
 
 </td>
 </tr>
@@ -71,59 +118,107 @@ Our support team is available to assist customers with service-related questions
 
 ---
 
-## 🚀 Our Mission
+## 🏗️ Infrastructure & Networking
 
-We are committed to building a better entertainment experience through:
+XUI provides advanced infrastructure management tools to help IPTV operators build scalable and highly available streaming environments.
 
-- **Quality** — Focus on a smooth and enjoyable user experience.
-- **Innovation** — Continuously improving our platform and services.
-- **Convenience** — Making our service easy to access and use.
-- **Support** — Providing helpful assistance to our customers.
-- **Reliability** — Working toward a consistent service experience.
+| Capability | Description |
+|---|---|
+| Multi Main Architecture | High availability and redundancy |
+| Intelligent Routing | Optimized network traffic distribution |
+| Geo Load Balancing | Geographic traffic distribution |
+| CDN Integration | Global content delivery integration |
+| Origin Protection | Protection for origin infrastructure |
+| SSL Support | Secure communication |
+| Geo Routing | Region-based routing policies |
+| Server Monitoring | Geographic accessibility diagnostics |
 
 ---
 
-## 🌍 Connect With XUI
+## 🔐 Security & Reliability
+
+Infrastructure protection and service availability are essential for professional streaming operations.
+
+XUI combines multiple technologies to help operators maintain a stable and secure environment.
+
+- **DDoS Protection** — Advanced panel and stream delivery protection.
+- **Origin Protection** — Protect origin server infrastructure.
+- **ISP Blocking Mitigation** — Intelligent routing through UCS.
+- **SSL Support** — Secure communication.
+- **Server Diagnostics** — Identify regional accessibility and routing issues.
+- **High Availability** — Multiple Main Server architecture.
+
+---
+
+## 📊 Monitoring & Management
+
+XUI provides centralized management and diagnostic capabilities for daily IPTV operations.
+
+| System | Purpose |
+|---|---|
+| XDS | Advanced debugging and troubleshooting |
+| EPG Center | Centralized EPG management |
+| Geo Routing Check | Geographic accessibility monitoring |
+| Loopback Channels | Testing and diagnostics |
+| Server Allocation | Content and server organization |
+| Geo Control | Regional traffic policies |
+
+---
+
+## 💎 Why Choose XUI 1.8?
 
 <div align="center">
 
-### Official Website
-
-<a href="https://xuiofficial.com/">
-<img src="https://img.shields.io/badge/Visit_Our_Website-00C896?style=for-the-badge&logo=googlechrome&logoColor=white" height="40" />
-</a>
-
-### Customer Support
-
-<a href="https://t.me/xui_support">
-<img src="https://img.shields.io/badge/Chat_With_Support-229ED9?style=for-the-badge&logo=telegram&logoColor=white" height="40" />
-</a>
-
-**Telegram:** [@xui_support](https://t.me/xui_support)
+| Feature | Advantage |
+|:---|:---|
+| 🏢 Enterprise Infrastructure | Professional IPTV management |
+| ⚡ Network Optimization | Improved network stability and routing |
+| 🛡️ Advanced Protection | DDoS protection |
+| 🌍 Global CDN | Worldwide CDN integration |
+| 🔄 High Availability | Redundant server architecture |
+| 📡 Intelligent Routing | Geo Load Balancing |
+| 🔍 Advanced Diagnostics | Monitoring and troubleshooting |
+| 📈 Scalability | Small and large IPTV deployments |
 
 </div>
 
 ---
 
-## 📢 Stay Connected
+## 🌐 Official XUI Resources
 
-Follow our official channels for:
+<div align="center">
 
-- Service announcements
-- Application updates
-- New features and improvements
-- Important maintenance notifications
-- Customer support information
+<a href="https://xuiofficial.com/">
+<img src="https://img.shields.io/badge/🌐_OFFICIAL_WEBSITE-xuiofficial.com-00C896?style=for-the-badge" />
+</a>
+
+<a href="https://xuiofficial.com/docs/getting-started/introduction">
+<img src="https://img.shields.io/badge/📚_DOCUMENTATION-Read_Docs-1687D9?style=for-the-badge" />
+</a>
+
+<a href="https://t.me/xui_support">
+<img src="https://img.shields.io/badge/💬_TELEGRAM_SUPPORT-@xui__support-229ED9?style=for-the-badge" />
+</a>
+
+</div>
+
+### Connect With Our Team
+
+For technical assistance, service inquiries, or general questions, contact our official support team.
+
+**Telegram:** [@xui_support](https://t.me/xui_support)
+
+**Website:** [https://xuiofficial.com/](https://xuiofficial.com/)
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C896,50:087F5B,100:071A12&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C896,50:087F5B,100:061B16&height=120&section=footer" width="100%" />
 
-### XUI — Entertainment Without Compromise.
+### XUI 1.8 — Built for Performance. Designed for Scale.
 
-**Official Website:** https://xuiofficial.com/
+**Powering Professional IPTV Infrastructure.**
 
 © XUI. All Rights Reserved.
 
