@@ -1,12 +1,3 @@
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:063B70,50:087DBB,100:00A8E8&height=220&section=header&text=XUI%201.8&fontSize=85&fontColor=FFFFFF&fontAlignY=40&desc=ADVANCED%20IIPP%20%26%20OTT%20INFRASTRUCTURE&descSize=16&descAlignY=62" width="100%" />
-
-# XUI 1.8
-
-</div>
-
 ## 🚀 About XUI
 
 **XUI 1.8** is an enterprise-grade IPTV management platform developed for IPTV providers who demand performance, scalability, and reliability.
