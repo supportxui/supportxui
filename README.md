@@ -26,33 +26,25 @@ Whether managing a regional IPTV operation or a global streaming infrastructure,
 
 **🔍 XDS — XUI Debug System**
 
-## 🌐 Official XUI
+## Official XUI
 
 <div align="center">
 
-<a href="https://xuiofficial.com/">
-<img src="https://img.shields.io/badge/🌐_OFFICIAL_WEBSITE-xuiofficial.com-00C896?style=for-the-badge" />
-</a>
+**Explore XUI**
 
-<a href="https://xuiofficial.com/docs/getting-started/introduction">
-<img src="https://img.shields.io/badge/📚_DOCUMENTATION-Read_Docs-1687D9?style=for-the-badge" />
-</a>
+[Official Website](https://xuiofficial.com/) &nbsp; · &nbsp; [Documentation](https://xuiofficial.com/docs/getting-started/introduction) &nbsp; · &nbsp; [Telegram Support](https://t.me/xui_support)
 
-<a href="https://t.me/xui_support">
-<img src="https://img.shields.io/badge/💬_TELEGRAM_SUPPORT-@xui__support-229ED9?style=for-the-badge" />
-</a>
+<br/>
 
-</div>
-
-### Connect With Our Team
-
-For technical assistance, service inquiries, or general questions, contact our official support team.
-
-**Website:** [https://xuiofficial.com/](https://xuiofficial.com/)
+For technical assistance, service inquiries, or general questions,  
+please contact our official support team.
 
 **Telegram:** [@xui_support](https://t.me/xui_support)
 
-<div align="center">
-**Powering Professional IPTV Infrastructure.**
-© XUI. All Rights Reserved.
+<br/>
+
+---
+
+<sub>© XUI. All Rights Reserved.</sub>
+
 </div>
