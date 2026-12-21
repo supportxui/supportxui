@@ -18,39 +18,57 @@ XUI Paid Version introduces powerful infrastructure and management capabilities 
 
 </td>
 <td width="50%" valign="top">
+  
 ### 🖥️ Multi Main Servers
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+  
 ### 🌐 UCS — Unblocking Central System
+
 </td>
 <td width="50%" valign="top">
+  
 ### ⚡ CDN Integration
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+  
 ### 🌍 Server Blocking Status & Geo Routing Check
+
 </td>
 <td width="50%" valign="top">
+  
 ### 📡 EPG Center
+  
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+  
 ### 🔄 Loopback Channel Management
+
 </td>
 <td width="50%" valign="top">
+  
 ### 🗺️ Geo Control
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+  
 ### 📂 Server / Category Allocation
+  
 </td>
 <td width="50%" valign="top">
+  
 ### 🔍 XDS — XUI Debug System
+
 </td>
 </tr>
 </table>
