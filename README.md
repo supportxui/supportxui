@@ -11,8 +11,6 @@ Whether managing a regional IPTV operation or a global streaming infrastructure,
 
 [Official Website](https://xuiofficial.com/) &nbsp; · &nbsp; [Documentation](https://xuiofficial.com/docs/getting-started/introduction) &nbsp; · &nbsp; [Telegram Support](https://t.me/xui_support)
 
-<br/>
-
 For technical assistance, service inquiries, or general questions,  
 please contact our official support team.
 
