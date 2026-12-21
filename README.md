@@ -18,7 +18,7 @@ Whether managing a regional IPTV operation or a global streaming infrastructure,
   </tr>
   <tr>
     <td width="50%">
-      <strong>🌐 UCS — Unblocking Central System</strong>
+      <strong>🌐 Unblocking Central System</strong>
     </td>
     <td width="50%">
       <strong>⚡ CDN Integration</strong>
@@ -26,7 +26,7 @@ Whether managing a regional IPTV operation or a global streaming infrastructure,
   </tr>
   <tr>
     <td width="50%">
-      <strong>🌍 Server Blocking & Geo Routing Check</strong>
+      <strong>🌍 Server Blocking & Geo Check</strong>
     </td>
     <td width="50%">
       <strong>📡 EPG Center</strong>
